@@ -76,7 +76,7 @@ logic beyond setup() is needed:
 
 ```lua
 {
-  "Senal-D-A-Gunaratna/swapson.nvim",
+  "nerd-cat/swapson.nvim",
   dependencies = {
       "mason-org/mason.nvim", -- lazy.nvim spec field: ensures mason loads first
   },
